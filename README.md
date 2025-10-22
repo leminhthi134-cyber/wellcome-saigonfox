@@ -51,18 +51,18 @@
 <body>
     <div class="container">
         <div id="slide1" class="slide active">
-            <h1>Slide 1: Wellcome!</h1>
+            <h1> Wellcome!</h1>
             <p>🌿 Chào mừng bạn đến với SaiGonFox – server Minecraft chill và vui nhất!
 Nơi mọi người hòa đồng, thân thiện, vui vẻ và cùng nhau xây dựng một thế giới đầy màu sắc ✨
 Server có hệ thống claim đất bảo vệ công trình, shop mua bán tiện lợi, cùng nhiều tính năng thú vị khác như sethome, event và v.v 🏡💰
 Dù bạn muốn chill, xây nhà hay giao lưu cùng bạn bè, SaiGonFox luôn là nơi lý tưởng để thư giãn và tận hưởng Minecraft theo cách của riêng bạn 🌈</p>
         </div>
         <div id="slide2" class="slide">
-            <h1>Slide 2: ip server</h1>
+            <h1> ip server</h1>
             <p>ip của server nha > //saigonfox.id.vn:25602//</p>
         </div>
         <div id="slide3" class="slide">
-            <h1>Slide 3: luật server 🤲</h1>
+            <h1> luật server 🤲</h1>
             <p>
 ❌Không đùng TẤT CẢ các mod hỗ trợ, client hỗ trợ, mod hack, client hack,... Cấm dupe đồ
               
@@ -76,11 +76,11 @@ TUYỆT ĐỐI TÔN TRỌNG ADMIN, tôn trọng tất cả mọi người trong 
 ❤️Chúc các bạn chơi game vui vẻ !</p>
         </div>
         <div id="slide4" class="slide">
-            <h1>Slide 4: discord server 🎮 </h1>
-            <p>//https://discord.com/invite/5uba2WPr// ❤️❤️</p>
+            <h1> discord server 🎮 </h1>
+            <p>https://discord.gg/VDRj9qja ❤️❤️</p>
         </div>
         <div id="slide5" class="slide">
-            <h1>Slide 5: link vô box chính chúc bạn chơi vui vẻ 🤩</h1>
+            <h1> link vô box chính chúc bạn chơi vui vẻ 🤩</h1>
             <p>https://m.me/j/Aba50PX8h7tBfI_N/?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExRmNqUFltVWR0VUtCM21mdQEeREAr95xH7rPbFsaCw0czk1-hyVxVRdTtG5cjd6yhYwHZvulcUnwikY53yDw_aem_7qJojM6tTagTsZD-GVjx5w</p>
         </div>
         <button id="prevBtn">Trước</button>
